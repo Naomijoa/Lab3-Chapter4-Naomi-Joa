@@ -1,0 +1,11 @@
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyPowerLib/bin/Debug/net10.0/MyPowerLib.deps.json
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyPowerLib/bin/Debug/net10.0/MyPowerLib.dll
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyPowerLib/bin/Debug/net10.0/MyPowerLib.pdb
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyPowerLib/obj/Debug/net10.0/MyPowerLib.GeneratedMSBuildEditorConfig.editorconfig
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyPowerLib/obj/Debug/net10.0/MyPowerLib.AssemblyInfoInputs.cache
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyPowerLib/obj/Debug/net10.0/MyPowerLib.AssemblyInfo.cs
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyPowerLib/obj/Debug/net10.0/MyPowerLib.csproj.CoreCompileInputs.cache
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyPowerLib/obj/Debug/net10.0/MyPowerLib.dll
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyPowerLib/obj/Debug/net10.0/refint/MyPowerLib.dll
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyPowerLib/obj/Debug/net10.0/MyPowerLib.pdb
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyPowerLib/obj/Debug/net10.0/ref/MyPowerLib.dll

@@ -1,0 +1,11 @@
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyRootLib/MyRootLib/bin/Debug/net10.0/MyRootLib.deps.json
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyRootLib/MyRootLib/bin/Debug/net10.0/MyRootLib.dll
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyRootLib/MyRootLib/bin/Debug/net10.0/MyRootLib.pdb
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyRootLib/MyRootLib/obj/Debug/net10.0/MyRootLib.GeneratedMSBuildEditorConfig.editorconfig
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyRootLib/MyRootLib/obj/Debug/net10.0/MyRootLib.AssemblyInfoInputs.cache
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyRootLib/MyRootLib/obj/Debug/net10.0/MyRootLib.AssemblyInfo.cs
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyRootLib/MyRootLib/obj/Debug/net10.0/MyRootLib.csproj.CoreCompileInputs.cache
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyRootLib/MyRootLib/obj/Debug/net10.0/MyRootLib.dll
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyRootLib/MyRootLib/obj/Debug/net10.0/refint/MyRootLib.dll
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyRootLib/MyRootLib/obj/Debug/net10.0/MyRootLib.pdb
+/Users/naomijoa/Desktop/Lab3/Chapter4/MyRootLib/MyRootLib/obj/Debug/net10.0/ref/MyRootLib.dll
